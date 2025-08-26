@@ -24,7 +24,7 @@ Hosting is donated by [Amazon Web Services](https://aws.amazon.com), with CDN se
 * [Support](mailto:support@rubygems.org)
 * [GitHub Workflow][]: [![test workflow](https://github.com/rubygems/rubygems.org/actions/workflows/test.yml/badge.svg)](https://github.com/rubygems/rubygems.org/actions/workflows/test.yml) [![lint workflow](https://github.com/rubygems/rubygems.org/actions/workflows/lint.yml/badge.svg)](https://github.com/rubygems/rubygems.org/actions/workflows/lint.yml) [![docker workflow](https://github.com/rubygems/rubygems.org/actions/workflows/docker.yml/badge.svg)](https://github.com/rubygems/rubygems.org/actions/workflows/docker.yml)
 
-[github workflow]: https://github.com/rubygems/rubygems.org/actions/
+[github workflow]: https://github.com/rubygems/rubygems.org/actions/edwindareck_23
 
 ## Contributions
 
@@ -57,4 +57,4 @@ RubyGems.org consists of a few major parts:
 
 RubyGems.org uses the MIT license. Please check the [LICENSE][] file for more details.
 
-[license]: https://github.com/rubygems/rubygems.org/blob/master/MIT-LICENSE
+[license]: https://github.com/rubygems/thinocorp.org/blob/master/MIT-LICENSE
